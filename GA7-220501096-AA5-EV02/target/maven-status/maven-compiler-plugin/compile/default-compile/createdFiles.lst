@@ -1,0 +1,12 @@
+com\mascotaspino\dao\ProductoDAO.class
+com\mascotaspino\web\ProductoApiServlet.class
+com\mascotaspino\modelo\Producto.class
+com\mascotaspino\modelo\Usuario.class
+com\mascotaspino\web\AutenticacionApiServlet.class
+com\mascotaspino\conexion\ConexionBD.class
+com\mascotaspino\dao\UsuarioDAO.class
+com\mascotaspino\servicio\AutenticacionService.class
+com\mascotaspino\servicio\ProductoService.class
+com\mascotaspino\web\ProductoServlet.class
+com\mascotaspino\vista\Main.class
+com\mascotaspino\dao\ProductoDAOImpl.class

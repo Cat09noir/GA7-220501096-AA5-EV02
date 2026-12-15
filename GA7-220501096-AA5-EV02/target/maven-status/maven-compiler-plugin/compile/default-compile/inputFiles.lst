@@ -1,0 +1,12 @@
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\conexion\ConexionBD.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\dao\ProductoDAO.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\dao\ProductoDAOImpl.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\dao\UsuarioDAO.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\modelo\Producto.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\modelo\Usuario.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\servicio\AutenticacionService.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\servicio\ProductoService.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\vista\Main.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\web\AutenticacionApiServlet.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\web\ProductoApiServlet.java
+C:\GA7-220501096-AA5-EV02\src\main\java\com\mascotaspino\web\ProductoServlet.java
