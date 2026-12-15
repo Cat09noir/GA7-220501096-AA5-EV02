@@ -1,0 +1,8 @@
+EVIDENCIA GA7-220501096-AA5-EV01
+Diseño y desarrollo de servicios web - caso.
+
+Proyecto: Mascotas Pino – Servicio web de registro e inicio de sesión.
+Aprendiz: Icsaid Andrey Pino Vanegas.
+
+Repositorio GitHub configurado en el proyecto:
+https://github.com/Cat09noir/GA7-220501096-AA5-EV02.git

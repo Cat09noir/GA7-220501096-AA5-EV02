@@ -1,0 +1,59 @@
+MASCOTAS PINO - ENDPOINTS API
+Evidencia GA7-220501096-AA5-EV02
+
+URL BASE (Tomcat local):
+http://localhost:8080/mascotas-pino
+
+AUTENTICACIÓN
+1. POST /api/auth/registro
+   Body JSON:
+   {
+     "usuario": "usuario_prueba",
+     "contrasena": "Clave123!"
+   }
+   Respuesta esperada: 201 si se registra. 400 si los datos son inválidos o el usuario ya existe.
+
+2. POST /api/auth/login
+   Body JSON:
+   {
+     "usuario": "usuario_prueba",
+     "contrasena": "Clave123!"
+   }
+   Respuesta esperada: 200 si las credenciales son correctas; 401 si no lo son.
+
+PRODUCTOS
+3. GET /api/productos
+   Consulta todos los productos.
+   Respuesta esperada: 200 y un arreglo JSON.
+
+4. POST /api/productos
+   Body JSON de ejemplo:
+   {
+     "imagen": "https://via.placeholder.com/400x300",
+     "nombre": "Producto de prueba API",
+     "idCategoria": 1,
+     "descripcion": "Registro realizado para probar el servicio.",
+     "precio": 25000.00,
+     "stock": 8
+   }
+   Respuesta esperada: 201 si se registra.
+
+5. PUT /api/productos/{id}
+   Reemplazar {id} por el identificador real del producto.
+   Usar el mismo formato JSON del POST.
+   Respuesta esperada: 200 si se actualiza; 404 si no existe.
+
+6. DELETE /api/productos/{id}
+   Reemplazar {id} por el identificador real del producto.
+   Respuesta esperada: 204 si se elimina; 404 si no existe.
+
+VALIDACIONES
+- Los cuerpos se envían como raw / JSON (Content-Type: application/json).
+- La categoría indicada en idCategoria debe existir en la tabla categoria.
+- Precio y stock no pueden ser negativos.
+- Ejecutar primero el GET para consultar los IDs existentes.
+- No usar el punto final después de la URL.
+- La URL base requiere que Tomcat esté iniciado y que la aplicación mascotas-pino esté desplegada.
+
+IMPORTANTE
+Los códigos anteriores son los resultados esperados definidos por el código. Registre en el documento de pruebas el código realmente devuelto por Postman.
